@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6 основных веб-шрифтов</title>
+    <style>
+        /* Общие стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* Сетка шрифтов */
+        .fonts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .font-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .font-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .font-header {
+            padding: 20px;
+            background-color: #f1f3f4;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .font-name {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+        
+        .font-category {
+            color: #666;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .font-content {
+            padding: 25px;
+        }
+        
+        .font-sample {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+        
+        .font-description {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        .font-usage {
+            font-size: 0.9rem;
+            color: #777;
+            border-top: 1px dashed #e0e0e0;
+            padding-top: 15px;
+        }
+        
+        /* Стили для каждого шрифта */
+        .serif {
+            font-family: 'Times New Roman', Times, serif;
+        }
+        
+        .sans-serif {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        .monospace {
+            font-family: 'Courier New', Courier, monospace;
+        }
+        
+        .cursive {
+            font-family: 'Brush Script MT', cursive;
+        }
+        
+        .fantasy {
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+        
+        .display {
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        @media (max-width: 768px) {
+            .fonts-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>6 основных веб-шрифтов</h1>
+            <p class="subtitle">Демонстрация наиболее распространенных шрифтовых семейств в веб-дизайне</p>
+        </header>
+        
+        <div class="fonts-grid">
+            <!-- Шрифт 1: Serif -->
+            <div class="font-card">
+                <div class="font-header">
+                    <h2 class="font-name serif">Serif</h2>
+                    <div class="font-category">Засечковый шрифт</div>
+                </div>
+                <div class="font-content">
+                    <div class="font-sample serif">Съешь же ещё этих мягких французских булок, да выпей чаю.</div>
+                    <p class="font-description">Шрифты с засечками считаются традиционными и формальными. Они хорошо подходят для печатных материалов и длинных текстов, так как засечки помогают глазу легче следить за строкой.</p>
+                    <p class="font-usage">Используется для: основного текста в книгах, газетах, официальных документах.</p>
+                </div>
+            </div>
+            
+            <!-- Шрифт 2: Sans-serif -->
+            <div class="font-card">
+                <div class="font-header">
+                    <h2 class="font-name sans-serif">Sans-serif</h2>
+                    <div class="font-category">Рубленый шрифт</div>
+                </div>
+                <div class="font-content">
+                    <div class="font-sample sans-serif">Съешь же ещё этих мягких французских булок, да выпей чаю.</div>
+                    <p class="font-description">Шрифты без засечек выглядят современно и минималистично. Они хорошо читаются на экранах, поэтому широко используются в веб-дизайне и интерфейсах.</p>
+                    <p class="font-usage">Используется для: веб-сайтов, мобильных приложений, заголовков, презентаций.</p>
+                </div>
+            </div>
+            
+            <!-- Шрифт 3: Monospace -->
+            <div class="font-card">
+                <div class="font-header">
+                    <h2 class="font-name monospace">Monospace</h2>
+                    <div class="font-category">Моноширинный шрифт</div>
+                </div>
+                <div class="font-content">
+                    <div class="font-sample monospace">Съешь же ещё этих мягких французских булок, да выпей чаю.</div>
+                    <p class="font-description">Моноширинные шрифты имеют одинаковую ширину для всех символов. Они имитируют текст, набранный на печатной машинке, и широко используются в программировании.</p>
+                    <p class="font-usage">Используется для: кода, терминалов, технической документации.</p>
+                </div>
+            </div>
+            
+            <!-- Шрифт 4: Cursive -->
+            <div class="font-card">
+                <div class="font-header">
+                    <h2 class="font-name cursive">Cursive</h2>
+                    <div class="font-category">Рукописный шрифт</div>
+                </div>
+                <div class="font-content">
+                    <div class="font-sample cursive">Съешь же ещё этих мягких французских булок, да выпей чаю.</div>
+                    <p class="font-description">Рукописные шрифты имитируют почерк человека. Они добавляют тексту индивидуальность и неформальность, но могут быть трудны для чтения в больших объемах.</p>
+                    <p class="font-usage">Используется для: приглашений, логотипов, декоративных элементов.</p>
+                </div>
+            </div>
+            
+            <!-- Шрифт 5: Fantasy -->
+            <div class="font-card">
+                <div class="font-header">
+                    <h2 class="font-name fantasy">Fantasy</h2>
+                    <div class="font-category">Декоративный шрифт</div>
+                </div>
+                <div class="font-content">
+                    <div class="font-sample fantasy">Съешь же ещё этих мягких французских булок, да выпей чаю.</div>
+                    <p class="font-description">Декоративные шрифты имеют стилизованный, часто тематический дизайн. Они привлекают внимание, но их следует использовать умеренно из-за низкой читабельности.</p>
+                    <p class="font-usage">Используется для: заголовков, логотипов, специальных проектов.</p>
+                </div>
+            </div>
+            
+            <!-- Шрифт 6: Display -->
+            <div class="font-card">
+                <div class="font-header">
+                    <h2 class="font-name display">Display</h2>
+                    <div class="font-category">Акцидентный шрифт</div>
+                </div>
+                <div class="font-content">
+                    <div class="font-sample display">Съешь же ещё этих мягких французских булок, да выпей чаю.</div>
+                    <p class="font-description">Акцидентные шрифты предназначены для использования в крупных размерах. Они имеют выразительный характер и часто используются для выделения важных элементов.</p>
+                    <p class="font-usage">Используется для: заголовков, плакатов, рекламных материалов.</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Демонстрация 6 основных шрифтовых семейств в веб-дизайне</p>
+        </footer>
+    </div>
+</body>
+</html>
